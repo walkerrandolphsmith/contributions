@@ -13,3 +13,8 @@ List of open source contributions
     * https://github.com/cypress-io/cypress-documentation/pull/185
 * [quasimatic](https://github.com/quasimatic/experiment)
   * https://github.com/quasimatic/experiment/pull/1
+* [developer-icons](https://github.com/xandemon/developer-icons)
+  * Support tree shaking https://github.com/xandemon/developer-icons/pull/66
+  * https://github.com/xandemon/developer-icons/pull/64
+* [react-treeview](https://github.com/chenglou/react-treeview)
+   * https://github.com/chenglou/react-treeview/pull/67
