@@ -5,6 +5,8 @@ List of open source contributions
 * [VersionOne Python SDK](https://github.com/walkerrandolphsmith/VersionOne.SDK.Python)
 * [VersionOne Component Library](https://github.com/versionone/component-library/commits/master?author=walkerrandolphsmith)
 * [VersionOne JavaScript SDK](https://github.com/versionone/VersionOne.SDK.JavaScript/commits/master?author=walkerrandolphsmith)
+* [jsreport](https://github.com/jsreport/jsreport)
+  * https://github.com/jsreport/jsreport/pull/1301
 * [jsoneditor](https://github.com/josdejong/jsoneditor)
   * https://github.com/josdejong/jsoneditor/pull/383
 * [kafdrop](https://github.com/obsidiandynamics/kafdrop)
