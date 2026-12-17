@@ -21,6 +21,6 @@ List of open source contributions
 * [react-treeview](https://github.com/chenglou/react-treeview)
    * https://github.com/chenglou/react-treeview/pull/67
 * [azure-functions](https://github.com/Azure/Azure-Functions)
-  * Issue: Node.js Service Bus trigger can pass fewer correlation ids than messages in a batch https://github.com/Azure/Azure-Functions/issues/2084
+  * Issue: Node.js Service Bus trigger batches can miss correlation ids https://github.com/Azure/Azure-Functions/issues/2084
 * [azure-functions-dotnet-worker](https://github.com/Azure/azure-functions-dotnet-worker)
-  * Issue: how to receive batches with the Service Bus trigger's `IsBatched` option https://github.com/Azure/azure-functions-dotnet-worker/issues/540
+  * Issue: receiving Service Bus batches with `IsBatched` https://github.com/Azure/azure-functions-dotnet-worker/issues/540
